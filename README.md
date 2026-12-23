@@ -1,6 +1,6 @@
 # GateNcrypt
 
-GateNcrypt is an early-stage project. This repository is its sanitized public record.
+GateNcrypt is a concept for a secure AI backend. The central design question is how a backend should control access between an AI application, its models and the services it can reach.
 
 Implementation, business planning, and operational details are maintained privately. No product capabilities, release dates, or commercial claims are established here.
 
@@ -15,3 +15,7 @@ Publish only deliberately reviewed, reusable material. Exclude credentials, pers
 ## Initial publication review
 
 2026-11-15: The initial public Git record was reviewed with automated credential scanning and a documentation review; no credentials were detected. This is a documentation-only milestone. No automated build or test checks are configured.
+
+---
+
+[Michael Tolson](https://github.com/Mtolson415) · [Portfolio](https://miketolson.com/)
